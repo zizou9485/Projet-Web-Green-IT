@@ -1,0 +1,362 @@
+/* Cette partie sert a rendre plus beau les titres sur tout les site et uniformiser l'ambiance le style */
+body {
+    background-color: #e8f5e9;
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+}
+
+header,footer {
+    background-image: url('../img/GreenIT_background.jpg');
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+section {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    color: #2E7D32;
+    text-align: center;
+}
+
+section h2 {
+    color: #1565c0;
+    text-align: center;
+}
+
+h2~h3 {
+    color: #ad1457;
+    text-align: center;
+}
+/* Cette partie sert a rendre plus beau les element de navigation sur toute les page ca donne du style */
+nav a {
+    display: inline-block;
+    padding: 10px;
+    margin: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    transition: 0, 3s;
+}
+
+a:hover {
+    background-color: rgba(255, 255, 255, 0, 2);
+}
+
+nav a {
+    font-size: 1, 2em;
+    border: 1px solid transparent;
+}
+
+nav a:first-child:hover {
+    color: #ffeb3b;
+    background-color: #2E7D32;
+    border-color: #FFEB3B;
+}
+
+nav a:nth-child(2):hover {
+    color: #E040FB;
+    background-color: #623838;
+    border-color: #00E676;
+}
+
+nav a:nth-child(3):hover {
+    color: #00E676;
+    background-color: #333;
+    border-color: #00E676;
+}
+
+nav a:nth-child(4):hover {
+    color: #FF5722;
+    background-color: #3d2e17;
+    border-color: #ff5722;
+}
+
+section a {
+    color: #E91E63;
+    font-style: italic;
+    background-color: transparent;
+}
+
+section a:hover {
+    background-color: #fce4ec;
+    color: #880E4F;
+}
+
+header img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 15px;
+}
+/* Cette partie sert a rendre plus beau les post-it sur la page green it site web */
+#definition, #citation {
+    background-color: #e0f2f1;
+    border-left: 5px solid #009688;
+    text-align: center;
+    margin: 20px auto;
+    padding: 15px;
+    font-style: italic;
+    color: #004D40;
+    width: 80%;
+    border-radius: 5px;
+}
+
+#postit {
+    display: flex;           
+    flex-wrap: wrap;         
+    justify-content: center; 
+    list-style-type: none;   
+    padding: 0;
+    margin-top: 30px;
+}
+.postit-item{
+    position: relative;
+    width: 200px;
+    height: 150px;
+    margin: 15px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 0 0 30px 0;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.2);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.postit-item ul{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 220px;
+    text-align: left;
+    font-weight: normal;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    list-style-type: none;
+}
+
+.postit-item:hover ul {
+    display: block;
+}
+.postit-item:hover {
+    transform: scale(1.05); 
+    z-index: 20; 
+}
+
+.postit-item:nth-child(1) { background-color: #FFCDD2; }
+
+.postit-item:nth-child(2) { background-color: #E1BEE7; }
+
+.postit-item:nth-child(3) { background-color: #BBDEFB; }
+
+.postit-item:nth-child(4) { background-color: #C8E6C9; }
+
+.postit-item:nth-child(5) { background-color: #FFF9C4; }
+/* Cette partie sert a rendre plus beau le tableau sur la page green it site web */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+thead, tfoot {
+    background-color: #2E7D32;
+    color: white;
+    font-weight: bold;
+}
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+tbody tr:hover {
+    background-color: #e8f5e9;
+}
+caption {
+    caption-side: top;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #2E7D32;
+    text-transform: uppercase;
+}
+/* Cette partie sert a rendre plus beau le site quiz green it */
+form {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+fieldset {
+    border: 2px solid #4CAF50;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+legend{
+    background-color: #2E7D32;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+fieldset p{
+    font-weight: bold;
+    color: #3d3d3d;
+    margin-bottom: 8px;
+    margin-top: 10px;
+}
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #3d3d3d;
+    margin-top: 10px;
+}
+input[type="text"],
+input[type="email"],
+input[type="date"],
+
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+input:focus, select:focus {
+    border-color: #2E7D32;
+    outline: none;
+}
+
+input[type="radio"] {
+    width: auto;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+input[type="radio"] + label{
+    display: inline;
+    font-weight: normal;
+    margin-top: 0;
+}
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+input[type="checkbox"] + label{
+    display: inline;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+button[type="button"]{
+    width: 100%;
+    background-color: #2E7D32;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+button[type="button"]:hover {
+    background-color: #1B5E20;
+}
+
+/* --- Style du Chatbot (TP4) --- */
+
+#chatbot-section {
+    max-width: 600px;
+    margin: 0 auto 30px auto; /* Centré avec une marge en bas */
+    text-align: center;
+}
+
+#chat-box {
+    border: 2px solid #2E7D32; /* Bordure verte */
+    background-color: #f9f9f9;
+    height: 300px;
+    overflow-y: scroll; /* Permet de scroller si beaucoup de messages */
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#input-area {
+    display: flex;
+    gap: 10px;
+}
+
+#user-input {
+    flex: 1; /* Prend toute la place disponible */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Style des bulles de message (pour plus tard) */
+.message {
+    padding: 10px 15px;
+    border-radius: 20px;
+    max-width: 80%;
+    word-wrap: break-word;
+    margin-bottom: 5px;
+}
+
+.user-message {
+    background-color: #E0F2F1; /* Vert très clair */
+    align-self: flex-end; /* Aligné à droite */
+    color: #004D40;
+    text-align: right;
+}
+
+.bot-message {
+    background-color: #2E7D32; /* Vert GreenIT */
+    align-self: flex-start; /* Aligné à gauche */
+    color: white;
+    text-align: left;
+}
